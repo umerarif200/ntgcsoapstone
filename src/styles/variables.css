@@ -1,0 +1,16 @@
+:root{
+  --brand:#3b82f6;
+  --bg:#ffffff;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --card:#ffffff;
+  --card-border:#e5e7eb;
+  --hero-grad1:#f5f7fa;
+  --hero-grad2:#e4f0f9;
+  --dark:#0f172a;
+  --light:#f8fafc;
+
+  --radius:16px;
+  --shadow:0 10px 25px rgba(0,0,0,.08);
+  --transition:all .25s ease;
+}
